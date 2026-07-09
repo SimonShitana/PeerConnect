@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PeerConnect | Chat</title>
+    <link rel="stylesheet" href="/css/theme.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div id="app-header"></div>
+
+      <main class="main-panel">
+        <section class="page-card chat-shell">
+          <aside class="chat-sidebar">
+            <div class="chat-sidebar__head">
+              <h2 class="chat-sidebar__title">Channels</h2>
+              <input class="chat-search" id="chat-search" type="search" placeholder="Search channels…" aria-label="Search channels" />
+            </div>
+            <div class="chat-channels" id="chat-channels" role="tablist" aria-label="Chat channels">
+              <button class="chat-channel is-active" type="button" data-channel="mental-health" role="tab">#mental-health</button>
+              <button class="chat-channel" type="button" data-channel="academic-tips" role="tab">#academic-tips</button>
+              <button class="chat-channel" type="button" data-channel="campus-life" role="tab">#campus-life</button>
+            </div>
+          </aside>
+
+          <div class="chat-main">
+            <header class="chat-main__header">
+              <button class="chat-back" id="chat-back" type="button" aria-label="Back to channels">&#8249;</button>
+              <h2 class="chat-main__title" id="chat-active-title">#mental-health</h2>
+              <span class="chat-main__status" id="chat-status">live</span>
+            </header>
+
+            <div class="chat-log" id="chat-log" aria-live="polite"></div>
+
+            <form class="chat-input-bar" id="chat-form">
+              <input class="chat-input" id="chat-input" type="text" placeholder="Share something supportive…" autocomplete="off" maxlength="500" />
+              <button class="btn btn--primary chat-send" type="submit">Send</button>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/js/firebase-init.js"></script>
+    <script type="module" src="/js/shared-header.js"></script>
+    <script type="module" src="/js/auth-guard.js"></script>
+    <script type="module" src="/chat/chat.js"></script>
+  </body>
+</html>

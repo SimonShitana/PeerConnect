@@ -1,0 +1,61 @@
+:root {
+  --color-primary: #2f4bff;
+  --color-primary-strong: #261a8f;
+  --color-accent: #6f5fff;
+  --color-accent-soft: #dfe4ff;
+  --color-surface: rgba(255, 255, 255, 0.78);
+  --color-surface-strong: rgba(255, 255, 255, 0.95);
+  --color-surface-soft: #eef7ff;
+  --color-border: rgba(255, 255, 255, 0.5);
+  --color-text: #17263d;
+  --color-muted: #61718a;
+  --shadow: 0 26px 60px rgba(20, 45, 90, 0.16);
+  --radius-lg: 12px;
+  --radius-md: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: linear-gradient(135deg, #f5fbff 0%, #e9f2ff 42%, #e0f3f8 100%);
+  color: var(--color-text);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+body.dark {
+  --color-surface: rgba(15, 23, 42, 0.78);
+  --color-surface-strong: rgba(15, 23, 42, 0.94);
+  --color-surface-soft: #111827;
+  --color-border: rgba(255, 255, 255, 0.14);
+  --color-text: #e2e8f0;
+  --color-muted: #94a3b8;
+  background: linear-gradient(135deg, #0f172a 0%, #111827 100%);
+  color: var(--color-text);
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.eyebrow {
+  color: var(--color-primary-strong);
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}

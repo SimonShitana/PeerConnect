@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PeerConnect | Loading</title>
+    <link rel="stylesheet" href="/css/theme.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+  </head>
+  <body>
+    <main class="auth-shell">
+      <section class="glass-panel loading-card">
+        <img class="loading-logo" src="./logo-tr.png" alt="PeerConnect logo" />
+        <h1>Preparing your workspace</h1>
+        <p>Setting up your dashboard experience for you.</p>
+        <div class="progress-track" aria-hidden="true">
+          <div id="loading-progress" class="progress-fill"></div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const progress = document.getElementById("loading-progress");
+      const totalSteps = 100;
+      let current = 0;
+
+      const interval = window.setInterval(() => {
+        current += 4;
+        if (progress) {
+          progress.style.width = `${Math.min(current, totalSteps)}%`;
+        }
+
+        if (current >= totalSteps) {
+          window.clearInterval(interval);
+          window.setTimeout(() => {
+            window.location.href = "/dashboard/";
+          }, 150);
+        }
+      }, 100);
+    </script>
+  </body>
+</html>

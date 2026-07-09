@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PeerConnect | Reports</title>
+    <link rel="stylesheet" href="/css/theme.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div id="app-header"></div>
+
+      <main class="main-panel">
+        <section class="page-card">
+          <div class="page-header">
+            <div>
+              <p class="eyebrow">Coordinator view</p>
+              <h2 class="page-title">Reports</h2>
+              <p class="page-subtitle">Reporting dashboards will be built here.</p>
+            </div>
+          </div>
+          <section class="content-grid">
+            <article class="card">
+              <h3>Monthly summary</h3>
+              <p>124 students assisted this month.</p>
+            </article>
+            <article class="card">
+              <h3>Semester progress</h3>
+              <p>Steady rise in counseling visits and workshop attendance.</p>
+            </article>
+          </section>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/js/firebase-init.js"></script>
+    <script type="module" src="/js/shared-header.js"></script>
+    <script type="module" src="/js/auth-guard.js"></script>
+    <script type="module" src="/reports/reports.js"></script>
+  </body>
+</html>

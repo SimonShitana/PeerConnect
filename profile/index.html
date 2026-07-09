@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PeerConnect | Profile</title>
+    <link rel="stylesheet" href="/css/theme.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div id="app-header"></div>
+
+      <main class="main-panel">
+        <section class="page-card">
+          <div class="page-header">
+            <div>
+              <p class="eyebrow">Account</p>
+              <h2 class="page-title">Profile</h2>
+              <p class="page-subtitle">Your account photo, password, and preferences sync with Firebase.</p>
+            </div>
+          </div>
+          <section class="content-grid">
+            <article class="card">
+              <h3>Student account</h3>
+              <p>Use the account menu in the top-right to upload a profile photo, change your password, and review your details.</p>
+            </article>
+            <article class="card">
+              <h3>Preferences</h3>
+              <p>Notification and dark mode switches update live in your Firestore profile once you toggle them.</p>
+            </article>
+          </section>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/js/firebase-init.js"></script>
+    <script type="module" src="/js/shared-header.js"></script>
+    <script type="module" src="/js/auth-guard.js"></script>
+    <script type="module" src="/profile/profile.js"></script>
+  </body>
+</html>

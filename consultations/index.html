@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PeerConnect | Consultations</title>
+    <link rel="stylesheet" href="/css/theme.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div id="app-header"></div>
+
+      <main class="main-panel">
+        <section class="page-card">
+          <div class="page-header">
+            <div>
+              <p class="eyebrow">Confidential notes</p>
+              <h2 class="page-title">Consultations</h2>
+              <p class="page-subtitle">Secure case notes and follow-up reminders will appear here.</p>
+            </div>
+          </div>
+          <section id="consultations-list" class="content-grid"></section>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/js/firebase-init.js"></script>
+    <script type="module" src="/js/shared-header.js"></script>
+    <script type="module" src="/js/auth-guard.js"></script>
+    <script type="module" src="/consultations/consultations.js"></script>
+  </body>
+</html>
